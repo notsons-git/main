@@ -16,6 +16,12 @@
   </tbody>
 </table>
 
+<div align="center">
+
+<img src="https://lastfm-api.batuhantrkgl.tech/api/widget/notsons?theme=dark" alt="Last.fm Now Playing">
+
+</div>
+
 <img src="./img/About.png" alt="About" width="100%">
 
 <img align="right" src="./img/ascii-red-john.png" width="250" alt="ASCII Red John">
