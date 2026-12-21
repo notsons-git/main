@@ -2,12 +2,6 @@
 
 <img src="./img/header.png" alt="notsons" width="100%">
 
-<p>
-  <a href="https://github.com/notsons-git">
-    <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="26">
-  </a>
-</p>
-
 </div>
 
 <table align="center">
@@ -74,3 +68,13 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 </picture>
 
 </div>
+
+
+<p align="center">
+  <sub><em>
+    TYGER! TYGER! BURNING BRIGHT,<br>
+    IN THE FORESTS OF THE NIGHT;<br>
+    WHAT IMMORTAL HAND OR EYE,<br>
+    COULD FRAME THY FEARFUL SYMMETRY?
+  </em></sub>
+</p>
