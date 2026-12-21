@@ -10,7 +10,7 @@
   <tbody>
     <tr>
       <td align="center">
-        <em>When you're dead, you're dead, and until then, there's ice cream.</em>
+        <em>Когда ты мёртв, ты мёртв. А пока — есть мороженое.</em>
         <br>
         © <strong>Patrick Jane</strong>
       </td>
@@ -76,9 +76,9 @@
 
 <div align="center">
 
-> <sub><em>Tyger Tyger, burning bright,</em></sub>  
-> <sub><em>In the forests of the night;</em></sub>  
-> <sub><em>What immortal hand or eye,</em></sub>  
-> <sub><em>Could frame thy fearful symmetry?</em></sub>
+> <sub><em>Тигр, тигр, яркий пламень,</em></sub>  
+> <sub><em>В лесах ночных горишь;</em></sub>  
+> <sub><em>Чья бессмертная рука</em></sub>  
+> <sub><em>Создать твой грозный лик смогла?</em></sub>
 
 </div>
