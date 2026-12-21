@@ -30,8 +30,8 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 
 | Repository | Description |
 |:--|:--|
-| [test](https://github.com/notsons-git/test) | Notes, reference materials, and practical assignments covering Linux, Bash, Git, Docker, and other development tools. |
-| [Hardware Architecture](https://github.com/notsons-git/Hardware_architecture) | Class notes, homework, and small utilities for the Hardware Architecture course. |
+| [test](https://github.com/notsons-git/test) | Notes, reference materials, and practical assignments for the Operating Systems and Environments course. |
+| [Hardware Architecture](https://github.com/notsons-git/Hardware_architecture) | Class notes, homework, and practical assignments for the Computer Hardware Architecture course. |
 
 ### Personal projects
 
