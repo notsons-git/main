@@ -20,7 +20,7 @@
 
 <div align="center">
 
-![Сейчас играет](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=1&theme=dark&bg_color=130C06&border_radius=0&header_style=none&footer_style=none&maxage=120)
+![Сейчас играет](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=1&theme=dark&bg_color=130C06&radius=0&header=0&logo=0&profile=off&footer=off)
 
 </div>
 
