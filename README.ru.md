@@ -1,4 +1,4 @@
-<div align="center"><sub><a href="./README.md">EN</a> / <strong>RU</strong></sub></div>
+<div align="center"><img src="./img/icons/language-icon.png" width="16" height="16" align="absmiddle" alt="Language"> <sub><a href="./README.md">EN</a> / <strong>RU</strong></sub></div>
 
 <div align="center">
 
