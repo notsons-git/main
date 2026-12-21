@@ -40,6 +40,7 @@
 <h3 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Архитектура аппаратных средств</a> · <em>конспекты и практические задания.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
+
 <h2 align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <em>Собственные проекты</em></h2>
 
 <h3 align="left"><a href="https://github.com/notsons-git/notaconverter">NotAconverter</a> · <em>стикеры для Telegram из видео, GIF и изображений.</em></h3>
@@ -137,6 +138,7 @@ while the wave keeps me afloat.</p>
 
 <h3 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Computer Hardware Architecture</a> · <em>notes and practical assignments.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
+
 
 <h2 align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <em>Personal projects</em></h2>
 
