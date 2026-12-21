@@ -15,8 +15,8 @@
     <tr>
       <td align="center">
         <em>“When you're dead, you're dead, and until then, there's ice cream.”</em>
-        <br><br>
-        — <strong>Patrick Jane</strong>
+        <br>
+        © <strong>Patrick Jane</strong>
       </td>
     </tr>
   </tbody>
