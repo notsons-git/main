@@ -22,20 +22,19 @@
 
 <img src="./img/john.gif" align="right" width="26%" alt="Red John · ASCII">
 
-<p align="left"><em>Я всё ещё ищу своё место в мире.</em><br>Учусь в колледже, принимаю жизнь такая, какая она есть,<br>
-
+<p align="left"><em>Я всё ещё ищу своё место в мире.</em><br>Учусь в колледже, принимаю жизнь такой, какая она есть, и плыву по течению — пока волна держит меня на плаву.</p>
 
 <br clear="all">
 
 <img src="./img/Projects.png" width="100%" alt="Проекты">
 
-<h3 align="left"><img src="./img/coursework.png" width="34" height="34" align="absmiddle" alt=""> <em>Учёба</em></h3>
+<h2 align="left"><img src="./img/coursework.png" width="34" height="34" align="absmiddle" alt=""> <em>Учёба</em></h2>
 
-<h4 align="left"><a href="https://github.com/notsons-git/test">Операционные системы и среды</a> · <em>конспекты и лабораторные работы.</em></h4>
-<p align="left"><a href="https://github.com/notsons-git/test/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/test?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" style="vertical-align:middle"></a> <a href="https://github.com/notsons-git/test"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" style="vertical-align:middle"></a></p>
+<h3 align="left"><a href="https://github.com/notsons-git/test">Операционные системы и среды</a> · <em>конспекты и лабораторные работы.</em></h3>
+<p align="left"><a href="https://github.com/notsons-git/test/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/test?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/test"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
-<h4 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Архитектура аппаратных средств</a> · <em>конспекты и практические задания.</em></h4>
-<p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" style="vertical-align:middle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" style="vertical-align:middle"></a></p>
+<h3 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Архитектура аппаратных средств</a> · <em>конспекты и практические задания.</em></h3>
+<p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
 <p align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Собственные проекты</em></strong></p>
 
@@ -48,7 +47,7 @@
 <img src="./img/Toolkit.png" width="100%" alt="Оборудование">
 
 <details open>
-<summary style="font-size:1.08em"><img src="./img/icons/PC-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>ПК и ноутбук</strong></summary>
+<summary><h3><img src="./img/icons/PC-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>ПК и ноутбук</strong></h3></summary>
 <div style="margin-left:2.5em">
 
 <dl><dd><strong>AMD Ryzen 5 5600X</strong>　<em>Процессор</em><br>
@@ -62,7 +61,7 @@
 </details>
 
 <details open>
-<summary style="font-size:1.08em"><img src="./img/icons/Joystick-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>Периферия и мониторы</strong></summary>
+<summary><h3><img src="./img/icons/Joystick-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>Периферия и мониторы</strong></h3></summary>
 <div style="margin-left:2.5em">
 
 <dl><dd><strong>AULA HERO 68 HE</strong>　<em>Клавиатура</em><br>
@@ -76,8 +75,11 @@
 
 <img src="./img/Activity.png" width="100%" alt="04 · Activity">
 
+<h3 align="left">Последние прослушивания · Last.fm</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/music-ru.svg" width="100%" alt="Last.fm · недавно прослушанные треки">
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/gaming-ru.svg" width="100%" alt="Последняя игра из Discord">
+<h3 align="left">Последняя игровая активность · Discord</h3>
+<h3 align="left">Серии активности</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/ru.svg" width="100%" alt="Серии дней · разработка, игры, музыка">
 <!-- presence source: discord 762730950605275167 -->
 
@@ -114,20 +116,19 @@
 
 <img src="./img/john.gif" align="right" width="26%" alt="Red John · ASCII">
 
-<p align="left"><em>I'm still finding my place in the world.</em><br>For now, I'm studying at college, taking life as it comes,<br>
-
+<p align="left"><em>I'm still finding my place in the world.</em><br>For now, I'm studying at college, taking life as it comes, and going with the flow — while the wave keeps me afloat.</p>
 
 <br clear="all">
 
 <img src="./img/Projects.png" width="100%" alt="Projects">
 
-<h3 align="left"><img src="./img/coursework.png" width="34" height="34" align="absmiddle" alt=""> <em>Coursework</em></h3>
+<h2 align="left"><img src="./img/coursework.png" width="34" height="34" align="absmiddle" alt=""> <em>Coursework</em></h2>
 
-<h4 align="left"><a href="https://github.com/notsons-git/test">Operating Systems and Environments</a> · <em>notes and laboratory assignments.</em></h4>
-<p align="left"><a href="https://github.com/notsons-git/test/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/test?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" style="vertical-align:middle"></a> <a href="https://github.com/notsons-git/test"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" style="vertical-align:middle"></a></p>
+<h3 align="left"><a href="https://github.com/notsons-git/test">Operating Systems and Environments</a> · <em>notes and laboratory assignments.</em></h3>
+<p align="left"><a href="https://github.com/notsons-git/test/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/test?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/test"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
-<h4 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Computer Hardware Architecture</a> · <em>notes and practical assignments.</em></h4>
-<p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" style="vertical-align:middle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" style="vertical-align:middle"></a></p>
+<h3 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Computer Hardware Architecture</a> · <em>notes and practical assignments.</em></h3>
+<p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
 <p align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Personal projects</em></strong></p>
 
@@ -140,7 +141,7 @@
 <img src="./img/Toolkit.png" width="100%" alt="Toolkit">
 
 <details open>
-<summary style="font-size:1.08em"><img src="./img/icons/PC-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>Desktop &amp; laptop</strong></summary>
+<summary><h3><img src="./img/icons/PC-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>Desktop &amp; laptop</strong></h3></summary>
 <div style="margin-left:2.5em">
 
 <dl><dd><strong>AMD Ryzen 5 5600X</strong>　<em>CPU</em><br>
@@ -154,7 +155,7 @@
 </details>
 
 <details open>
-<summary style="font-size:1.08em"><img src="./img/icons/Joystick-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>Peripherals &amp; displays</strong></summary>
+<summary><h3><img src="./img/icons/Joystick-icon.png" width="30" height="30" align="absmiddle" alt=""> <strong>Peripherals &amp; displays</strong></h3></summary>
 <div style="margin-left:2.5em">
 
 <dl><dd><strong>AULA HERO 68 HE</strong>　<em>Keyboard</em><br>
@@ -168,8 +169,11 @@
 
 <img src="./img/Activity.png" width="100%" alt="04 · Activity">
 
+<h3 align="left">Recently played · Last.fm</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/music-en.svg" width="100%" alt="Last.fm · recently played tracks">
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/gaming-en.svg" width="100%" alt="Last game from Discord">
+<h3 align="left">Latest gaming activity · Discord</h3>
+<h3 align="left">Activity streaks</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/en.svg" width="100%" alt="Daily streaks · development, gaming, music">
 <!-- presence source: discord 762730950605275167 -->
 

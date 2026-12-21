@@ -43,9 +43,12 @@ def save(name, content, h=64):
     ET.fromstring(svg)
     (out / (name+'.svg')).write_text(svg, encoding='utf8')
 
-def flame(x, active):
-    col = '#ff9d32' if active else '#a7a7a7'
-    return f'<text x="{x}" y="52" font-size="19" fill="{col}">🔥</text>'
+def streak_counter(x, value, active):
+    flame_color = '#ff9d32' if active else '#a7a7a7'
+    return (
+        f'<text x="{x}" y="52" font-size="19" fill="{flame_color}">🔥'
+        f'<tspan dx="5" font-size="22" fill="#ffffff">{escape(str(value))}</tspan></text>'
+    )
 
 def label(x,y,value,size,color='#faecd6'):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>'
@@ -55,10 +58,10 @@ def short(s):
 
 dividers = '<path stroke="#957458" d="M280 10v44 M560 10v44"/>'
 uid = os.getenv('DISCORD_ID','')
-game_art = ''
 def artwork(activity):
     app = str(activity.get('application_id',''))
-    key = str((activity.get('assets') or {}).get('large_image',''))
+    assets = activity.get('assets') or {}
+    key = str(activity.get('large_image') or assets.get('large_image') or '')
     if key.startswith('mp:'):
         url = 'https://media.discordapp.net/' + key[3:]
     elif app.isdecimal() and key.isdecimal():
@@ -76,7 +79,6 @@ def artwork(activity):
     except Exception as error:
         print('Game artwork unavailable:',type(error).__name__)
         return ''
-
 def matrix():
     rain = '<rect width="280" height="64" fill="#03130d"/><g font-family="monospace" font-size="10">'
     for i in range(25):
@@ -136,32 +138,36 @@ def publish_gaming():
     art = artwork(game) if game else ''
     name = game.get('name','')
     details = ' · '.join(part for part in (game.get('details',''),game.get('state','')) if part)
+
     if current_game_active:
-        heading = 'СЕЙЧАС ИГРАЕТ' if lang == 'ru' else 'NOW PLAYING'
         start = game.get('started_at')
         if start:
             minutes = max(0,int((time.time()-start/1000)/60))
-            details = (details+' · ' if details else '') + f'{minutes//60}:{minutes%60:02d}'
+            duration = f'{minutes//60}:{minutes%60:02d}'
+            details = (details+' · ' if details else '') + duration
     elif game:
-        heading = 'ПОСЛЕДНЯЯ ИГРА' if lang == 'ru' else 'LAST PLAYED'
         seen = game.get('seen_at')
         if seen:
             try:
                 stamp = dt.datetime.fromisoformat(seen).astimezone(dt.timezone.utc)
-                when = stamp.strftime('%d %b %Y · %H:%M UTC')
-                details = (details+' · ' if details else '') + when
+                details = (details+' · ' if details else '') + stamp.strftime('%d %b %Y · %H:%M UTC')
             except ValueError:
                 pass
     else:
-        heading = 'ПОСЛЕДНЯЯ ИГРА' if lang == 'ru' else 'LAST PLAYED'
-        name = 'Пока нет данных об игре' if lang == 'ru' else 'No game activity recorded yet'
-        details = 'Запусти игру с включённой активностью Discord' if lang == 'ru' else 'Start a game with Discord activity sharing enabled'
+        details = 'Запусти игру с включённой активностью Discord'
+
     if len(details)>92:
         details = details[:89]+'…'
+
     for lang in ['ru','en']:
-        heading = ('СЕЙЧАС ИГРАЕТ' if current_game_active else 'ПОСЛЕДНЯЯ ИГРА') if lang == 'ru' else ('NOW PLAYING' if current_game_active else 'LAST PLAYED')
+        if current_game_active:
+            heading = 'СЕЙЧАС ИГРАЕТ' if lang == 'ru' else 'NOW PLAYING'
+        else:
+            heading = 'ПОСЛЕДНЯЯ ИГРА' if lang == 'ru' else 'LAST PLAYED'
+
         display_name = name or ('Пока нет данных об игре' if lang == 'ru' else 'No game activity recorded yet')
         display_details = details or ('Нет дополнительной информации' if lang == 'ru' else 'No additional activity details')
+
         content = ''
         if art:
             content += f'<image x="0" y="0" width="840" height="96" preserveAspectRatio="xMidYMid slice" href="{art}" opacity=".42"/>'
@@ -170,6 +176,7 @@ def publish_gaming():
         content += label(420,59,display_name[:56],27,'#fffaf0')
         content += label(420,83,display_details,14,'#f4dbc3')
         save('gaming-'+lang,content,96)
+
 try:
     root = ET.fromstring(get('https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=3&header=0&footer=off&profile=off&logo=0'))
     rows = []
@@ -225,9 +232,8 @@ for lang,labels in [('ru',['Разработка','Игры','Музыка']),('
     for i,(title,count) in enumerate(zip(labels,counts)):
         cx = i*280+140
         count_text = str(count)+(' дн.' if lang=='ru' else ' d') if count!='—' else count
-        content += label(cx,25,title,19,'#ffffff')+label(cx,52,count_text,22,'#ffffff')
+        content += label(cx,25,title,19,'#ffffff')
         active = (bool(code and code != '—') if i == 0 else active_today(['games', 'music'][i-1]))
-        flame_x = cx - (len(count_text)*12.1/2) - 13
-        content += flame(flame_x, active)
+        content += streak_counter(cx, count_text, active)
     save(lang,content)
 
