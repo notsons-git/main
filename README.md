@@ -2,11 +2,13 @@
 
 <img src="./img/header.png" alt="notsons" width="100%">
 
-Development · Projects · Experiments
+<p>
+  <a href="https://github.com/notsons-git">
+    <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" height="26">
+  </a>
+</p>
 
 </div>
-
----
 
 <img src="./img/About.png" alt="About" width="100%">
 
@@ -40,11 +42,3 @@ I build software, explore technologies, and learn through practical projects. Th
 | Frontend & desktop | React, Electron, WPF |
 | Backend & data | Node.js, PostgreSQL, SQL Server, SQLite |
 | Tools | Git, Docker, Figma, FFmpeg |
-
----
-
-<div align="center">
-
-[GitHub Profile](https://github.com/notsons-git)
-
-</div>
