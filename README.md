@@ -10,16 +10,9 @@
 
 </div>
 
-<table align="center">
-  <tbody>
-    <tr>
-      <td align="center">
-        <p><em>“WHEN YOU'RE DEAD, YOU'RE DEAD, AND UNTIL THEN, THERE'S ICE CREAM.”</em></p>
-        <p>— <strong>Patrick Jane</strong></p>
-      </td>
-    </tr>
-  </tbody>
-</table>
+<p align="center">
+  <img src="./img/quote-patrick-jane.png" alt="When you're dead, you're dead, and until then, there's ice cream. — Patrick Jane" width="100%">
+</p>
 
 <img src="./img/About.png" alt="About" width="100%">
 
