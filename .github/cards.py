@@ -96,7 +96,15 @@ current_game_active = False
 last_game = state.get('last_game')
 if uid.isdecimal():
     try:
-        presence = json.loads(get('https://api.lanyard.rest/v1/users/'+uid))['data']
+        payload = json.loads(get('https://api.lanyard.rest/v1/users/'+uid))
+        if not payload.get('success') or not isinstance(payload.get('data'),dict):
+            raise RuntimeError('Lanyard did not return a presence object')
+        presence = payload['data']
+        activities = presence.get('activities') or []
+        game_activities = [
+            a for a in activities
+            if a.get('type') == 0 and a.get('name')
+        ]
         ignored_apps = re.compile(
             r'\b(open\s?code|visual studio code|vs code|vscode|cursor|intellij(?: idea)?|'
             r'pycharm|webstorm|rider|clion|sublime text|photoshop|illustrator|blender|'
@@ -105,29 +113,37 @@ if uid.isdecimal():
             r'microsoft edge)\b',
             re.I
         )
-        activity = next((
-            a for a in presence.get('activities', [])
-            if a.get('type') == 0
-            and a.get('name')
-            and not ignored_apps.search(str(a.get('name','')))
-        ), None)
+        eligible_games = [
+            a for a in game_activities
+            if not ignored_apps.search(str(a.get('name','')))
+        ]
+        print(
+            'Lanyard presence OK; '
+            f"status={presence.get('discord_status','unknown')}; "
+            f"desktop={bool(presence.get('active_on_discord_desktop'))}; "
+            f"activities={len(activities)}; "
+            f"game_activities={len(game_activities)}; "
+            f"eligible_games={len(eligible_games)}"
+        )
+        activity = eligible_games[0] if eligible_games else None
         if activity:
-            start = (activity.get('timestamps') or {}).get('start')
+            start_time = (activity.get('timestamps') or {}).get('start')
             last_game = {
                 'name': str(activity.get('name','')),
                 'details': str(activity.get('details') or ''),
                 'state': str(activity.get('state') or ''),
                 'application_id': str(activity.get('application_id') or ''),
                 'large_image': str((activity.get('assets') or {}).get('large_image') or ''),
-                'started_at': start if isinstance(start,(int,float)) else None,
+                'started_at': start_time if isinstance(start_time,(int,float)) else None,
                 'seen_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes')
             }
             state['last_game'] = last_game
             observe('games',today)
             current_game_active = True
+        else:
+            print('No eligible game was present in this Lanyard snapshot; saved last game remains unchanged.')
     except Exception as error:
-        print('Presence unavailable:',type(error).__name__)
-
+        print('Presence unavailable:',type(error).__name__,str(error)[:160])
 def publish_music():
     src = (out/'tracks.txt').read_text('utf8') if (out/'tracks.txt').exists() else ''
     for lang in ['ru','en']:

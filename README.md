@@ -22,7 +22,9 @@
 
 <img src="./img/john.gif" align="right" width="26%" alt="Red John · ASCII">
 
+<div align="left">
 <p align="left"><em>Я всё ещё ищу своё место в мире.</em><br>Учусь в колледже, принимаю жизнь такой, какая она есть, и плыву по течению — пока волна держит меня на плаву.</p>
+</div>
 
 <br clear="all">
 
@@ -36,7 +38,7 @@
 <h3 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Архитектура аппаратных средств</a> · <em>конспекты и практические задания.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
-<p align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Собственные проекты</em></strong></p>
+<h2 align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <em>Собственные проекты</em></h2>
 
 <p align="left"><a href="https://github.com/notsons-git/notaconverter"><strong>NotAconverter</strong></a> · <em>стикеры для Telegram из видео, GIF и изображений.</em><br>
 <a href="https://github.com/notsons-git/notaconverter/releases/tag/v1.2.0"><img src="./img/buttons/notaconverter.svg" alt="v1.2.0"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-Setup-1.2.0.exe"><img src="./img/buttons/notaconverter-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-macOS-arm64.dmg"><img src="./img/buttons/notaconverter-mac.svg" alt="Download macOS Apple Silicon DMG"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-x86_64.AppImage"><img src="./img/buttons/notaconverter-linux.svg" alt="Download Linux x86_64 AppImage"></a><a href="https://github.com/notsons-git/notaconverter"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
@@ -116,7 +118,9 @@
 
 <img src="./img/john.gif" align="right" width="26%" alt="Red John · ASCII">
 
+<div align="left">
 <p align="left"><em>I'm still finding my place in the world.</em><br>For now, I'm studying at college, taking life as it comes, and going with the flow — while the wave keeps me afloat.</p>
+</div>
 
 <br clear="all">
 
@@ -130,7 +134,7 @@
 <h3 align="left"><a href="https://github.com/notsons-git/Hardware_architecture">Computer Hardware Architecture</a> · <em>notes and practical assignments.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22" align="absmiddle"></a> <a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →" height="22" align="absmiddle"></a></p>
 
-<p align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Personal projects</em></strong></p>
+<h2 align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <em>Personal projects</em></h2>
 
 <p align="left"><a href="https://github.com/notsons-git/notaconverter"><strong>NotAconverter</strong></a> · <em>turn videos, GIFs and images into Telegram stickers.</em><br>
 <a href="https://github.com/notsons-git/notaconverter/releases/tag/v1.2.0"><img src="./img/buttons/notaconverter.svg" alt="v1.2.0"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-Setup-1.2.0.exe"><img src="./img/buttons/notaconverter-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-macOS-arm64.dmg"><img src="./img/buttons/notaconverter-mac.svg" alt="Download macOS Apple Silicon DMG"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-x86_64.AppImage"><img src="./img/buttons/notaconverter-linux.svg" alt="Download Linux x86_64 AppImage"></a><a href="https://github.com/notsons-git/notaconverter"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
