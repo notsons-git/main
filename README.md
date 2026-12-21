@@ -77,8 +77,8 @@
 
 <h3 align="left">Последние прослушивания · Last.fm</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/music-ru.svg" width="100%" alt="Last.fm · недавно прослушанные треки">
-<img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/gaming-ru.svg" width="100%" alt="Последняя игра из Discord">
 <h3 align="left">Последняя игровая активность · Discord</h3>
+<img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/gaming-ru.svg" width="100%" alt="Последняя игра из Discord">
 <h3 align="left">Серии активности</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/ru.svg" width="100%" alt="Серии дней · разработка, игры, музыка">
 <!-- presence source: discord 762730950605275167 -->
@@ -171,8 +171,8 @@
 
 <h3 align="left">Recently played · Last.fm</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/music-en.svg" width="100%" alt="Last.fm · recently played tracks">
-<img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/gaming-en.svg" width="100%" alt="Last game from Discord">
 <h3 align="left">Latest gaming activity · Discord</h3>
+<img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/gaming-en.svg" width="100%" alt="Last game from Discord">
 <h3 align="left">Activity streaks</h3>
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/en.svg" width="100%" alt="Daily streaks · development, gaming, music">
 <!-- presence source: discord 762730950605275167 -->
