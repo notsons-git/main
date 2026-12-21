@@ -7,7 +7,9 @@ on:
     branches: [main]
 permissions:
   contents: write
-concurrency: profile-cards
+concurrency:
+  group: profile-cards
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -16,11 +18,12 @@ jobs:
       - uses: actions/checkout@v4
       - name: Restore previously observed days
         run: |
-          mkdir cards
-          if git ls-remote --exit-code origin refs/heads/widgets; then
+          mkdir -p cards
+          if git ls-remote --exit-code origin refs/heads/widgets >/dev/null; then
             git fetch --depth=1 origin widgets
-            git archive FETCH_HEAD | tar -x -C cards
-          elif [ "$?" != 2 ]; then exit 1; fi
+            git archive FETCH_HEAD | tar -x -C cards --strip-components=0
+          fi
+          ls -la cards
       - run: python3 .github/cards.py
         env:
           DISCORD_ID: '762730950605275167'

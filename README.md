@@ -5,12 +5,12 @@
 <details name="notsons-language">
 <summary><strong>RU · Русский</strong></summary>
 
-<table align="center" cellpadding="10">
+<table align="center" cellpadding="14">
   <tbody>
     <tr>
-      <td align="center" style="border:1px solid #3d4650; padding:10px 18px;">
+      <td align="center">
         <em>“Когда ты мёртв, ты мёртв. А пока — есть мороженое.”</em>
-        <br><br>
+        <br>
         © <strong>Patrick Jane</strong>
       </td>
     </tr>
@@ -29,13 +29,13 @@
 
 <img src="./img/Projects.png" width="100%" alt="Проекты">
 
-<p align="left"><img src="./img/coursework.png" width="28" height="28" align="absmiddle" alt=""> <strong><em>Учёба</em></strong></p>
+<p align="left"><img src="./img/coursework.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Учёба</em></strong></p>
 
 <p align="left"><a href="https://github.com/notsons-git/test"><strong>Операционные системы и среды</strong></a> · <em>конспекты и лабораторные работы.</em><br><a href="https://github.com/notsons-git/test/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/test?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22"></a><a href="https://github.com/notsons-git/test"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
 
 <p align="left"><a href="https://github.com/notsons-git/Hardware_architecture"><strong>Архитектура аппаратных средств</strong></a> · <em>конспекты и практические задания.</em><br><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22"></a><a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
 
-<p align="left"><img src="./img/project-icon.png" width="28" height="28" align="absmiddle" alt=""> <strong><em>Собственные проекты</em></strong></p>
+<p align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Собственные проекты</em></strong></p>
 
 <p align="left"><a href="https://github.com/notsons-git/notaconverter"><strong>NotAconverter</strong></a> · <em>стикеры для Telegram из видео, GIF и изображений.</em><br>
 <a href="https://github.com/notsons-git/notaconverter/releases/tag/v1.2.0"><img src="./img/buttons/notaconverter.svg" alt="v1.2.0"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-Setup-1.2.0.exe"><img src="./img/buttons/notaconverter-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-macOS-arm64.dmg"><img src="./img/buttons/notaconverter-mac.svg" alt="Download macOS Apple Silicon DMG"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-x86_64.AppImage"><img src="./img/buttons/notaconverter-linux.svg" alt="Download Linux x86_64 AppImage"></a><a href="https://github.com/notsons-git/notaconverter"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
@@ -46,7 +46,7 @@
 <img src="./img/Toolkit.png" width="100%" alt="Оборудование">
 
 <details open>
-<summary><img src="./img/icons/PC-icon.png" width="24" height="24" align="absmiddle" alt=""> ПК и ноутбук</summary>
+<summary><img src="./img/icons/PC-icon.png" width="30" height="30" align="absmiddle" alt=""> ПК и ноутбук</summary>
 
 <dl><dd><strong>AMD Ryzen 5 5600X</strong>　<em>Процессор</em><br>
 <strong>Radeon RX 5700 XT 8 ГБ</strong>　<em>Видеокарта</em><br>
@@ -58,7 +58,7 @@
 </details>
 
 <details open>
-<summary><img src="./img/icons/Joystick-icon.png" width="24" height="24" align="absmiddle" alt=""> Периферия и мониторы</summary>
+<summary><img src="./img/icons/Joystick-icon.png" width="30" height="30" align="absmiddle" alt=""> Периферия и мониторы</summary>
 
 <dl><dd><strong>AULA HERO 68 HE</strong>　<em>Клавиатура</em><br>
 <strong>AJAZZ AJ179 Apex</strong>　<em>Мышь</em></dd></dl>
@@ -71,6 +71,7 @@
 <img src="./img/Activity.png" width="100%" alt="04 · Activity">
 
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/ru.svg" width="100%" alt="Серии дней · разработка, игры, музыка">
+<!-- presence source: discord 762730950605275167 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notsons-git/notsons-git/output/breakout-contribution-graph-dark.svg">
@@ -88,12 +89,12 @@
 <details name="notsons-language" open>
 <summary><strong>EN · English</strong></summary>
 
-<table align="center" cellpadding="10">
+<table align="center" cellpadding="14">
   <tbody>
     <tr>
-      <td align="center" style="border:1px solid #3d4650; padding:10px 18px;">
+      <td align="center">
         <em>“When you're dead, you're dead, and until then, there's ice cream.”</em>
-        <br><br>
+        <br>
         © <strong>Patrick Jane</strong>
       </td>
     </tr>
@@ -112,13 +113,13 @@
 
 <img src="./img/Projects.png" width="100%" alt="Projects">
 
-<p align="left"><img src="./img/coursework.png" width="28" height="28" align="absmiddle" alt=""> <strong><em>Coursework</em></strong></p>
+<p align="left"><img src="./img/coursework.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Coursework</em></strong></p>
 
 <p align="left"><a href="https://github.com/notsons-git/test"><strong>Operating Systems and Environments</strong></a> · <em>notes and laboratory assignments.</em><br><a href="https://github.com/notsons-git/test/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/test?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22"></a><a href="https://github.com/notsons-git/test"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
 
 <p align="left"><a href="https://github.com/notsons-git/Hardware_architecture"><strong>Computer Hardware Architecture</strong></a> · <em>notes and practical assignments.</em><br><a href="https://github.com/notsons-git/Hardware_architecture/commits"><img src="https://img.shields.io/github/last-commit/notsons-git/Hardware_architecture?label=Last%20updated&color=554332&labelColor=3d3028&style=flat-square" alt="Last updated" height="22"></a><a href="https://github.com/notsons-git/Hardware_architecture"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
 
-<p align="left"><img src="./img/project-icon.png" width="28" height="28" align="absmiddle" alt=""> <strong><em>Personal projects</em></strong></p>
+<p align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <strong><em>Personal projects</em></strong></p>
 
 <p align="left"><a href="https://github.com/notsons-git/notaconverter"><strong>NotAconverter</strong></a> · <em>turn videos, GIFs and images into Telegram stickers.</em><br>
 <a href="https://github.com/notsons-git/notaconverter/releases/tag/v1.2.0"><img src="./img/buttons/notaconverter.svg" alt="v1.2.0"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-Setup-1.2.0.exe"><img src="./img/buttons/notaconverter-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-macOS-arm64.dmg"><img src="./img/buttons/notaconverter-mac.svg" alt="Download macOS Apple Silicon DMG"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-x86_64.AppImage"><img src="./img/buttons/notaconverter-linux.svg" alt="Download Linux x86_64 AppImage"></a><a href="https://github.com/notsons-git/notaconverter"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
@@ -129,7 +130,7 @@
 <img src="./img/Toolkit.png" width="100%" alt="Toolkit">
 
 <details open>
-<summary><img src="./img/icons/PC-icon.png" width="24" height="24" align="absmiddle" alt=""> Desktop & laptop</summary>
+<summary><img src="./img/icons/PC-icon.png" width="30" height="30" align="absmiddle" alt=""> Desktop & laptop</summary>
 
 <dl><dd><strong>AMD Ryzen 5 5600X</strong>　<em>CPU</em><br>
 <strong>Radeon RX 5700 XT 8 GB</strong>　<em>GPU</em><br>
@@ -141,7 +142,7 @@
 </details>
 
 <details open>
-<summary><img src="./img/icons/Joystick-icon.png" width="24" height="24" align="absmiddle" alt=""> Peripherals & displays</summary>
+<summary><img src="./img/icons/Joystick-icon.png" width="30" height="30" align="absmiddle" alt=""> Peripherals & displays</summary>
 
 <dl><dd><strong>AULA HERO 68 HE</strong>　<em>Keyboard</em><br>
 <strong>AJAZZ AJ179 Apex</strong>　<em>Mouse</em></dd></dl>
@@ -154,6 +155,7 @@
 <img src="./img/Activity.png" width="100%" alt="04 · Activity">
 
 <img src="https://raw.githubusercontent.com/notsons-git/notsons-git/widgets/en.svg" width="100%" alt="Daily streaks · development, gaming, music">
+<!-- presence source: discord 762730950605275167 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/notsons-git/notsons-git/output/breakout-contribution-graph-dark.svg">

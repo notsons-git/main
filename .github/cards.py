@@ -15,12 +15,13 @@ file = out / 'days.json'
 state = json.loads(file.read_text()) if file.exists() else {}
 
 def get(url):
-    for attempt in range(2):
+    for attempt in range(3):
         try:
             with urlopen(Request(url, headers={'User-Agent':'Mozilla/5.0'}), timeout=18) as res:
                 return res.read().decode()
-        except (IncompleteRead, TimeoutError):
-            if attempt: raise
+        except (IncompleteRead, TimeoutError, OSError):
+            if attempt == 2: raise
+            time.sleep(1)
 
 def observe(key, date):
     last, count = state.get(key, ['', 0])
@@ -44,7 +45,7 @@ def save(name, content, h=64):
 
 def flame(x, active):
     col = '#ff9d32' if active else '#a7a7a7'
-    return f'<text x="{x}" y="50" font-size="25" fill="{col}">🔥</text>'
+    return f'<text x="{x}" y="44" font-size="19" fill="{col}">🔥</text>'
 
 def label(x,y,value,size,color='#faecd6'):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>'
@@ -94,12 +95,13 @@ if uid.isdecimal():
         print('Presence unavailable:',type(error).__name__)
 
 def publish_music():
+    src = (out/'tracks.txt').read_text('utf8') if (out/'tracks.txt').exists() else ''
     for lang in ['ru','en']:
         strip = ''
         if game:
             duration = '' if elapsed is None else f' · {elapsed//60}:{elapsed%60:02d}'
             strip = label(420,91,game[:46]+duration+'   /   '+dt.datetime.now(dt.timezone.utc).strftime('%H:%M UTC'),19)
-    save('music-'+lang, (out/'tracks.txt').read_text('utf8')+strip,102 if game else 64)
+        save('music-'+lang, src+strip,102 if game else 64)
 try:
     root = ET.fromstring(get('https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=3&header=0&footer=off&profile=off&logo=0'))
     rows = []
@@ -126,7 +128,8 @@ try:
         observe('music',date)
 except Exception as error:
     print('Last.fm unavailable:',type(error).__name__)
-    if not (out/'tracks.txt').exists(): raise
+    if not (out/'tracks.txt').exists():
+        (out/'tracks.txt').write_text(dividers,'utf8')
 publish_music()
 
 code = '—'
@@ -150,11 +153,8 @@ for lang,labels in [('ru',['Разработка','Игры','Музыка']),('
     content = backdrop+dividers
     counts=[code,streak('games') if uid else '—',streak('music')]
     for i,(title,count) in enumerate(zip(labels,counts)):
-        x = i*280+140
-        content += label(x,25,title,19,'#ffffff')+label(x,52,str(count)+(' дн.' if lang=='ru' else ' d') if count!='—' else count,22,'#ffffff')
-    xpos = [140, 420, 700]
-    content = content
-    for i in range(3):
+        cx = i*280+140
+        content += label(cx,25,title,19,'#ffffff')+label(cx,52,str(count)+(' дн.' if lang=='ru' else ' d') if count!='—' else count,22,'#ffffff')
         active = (bool(code and code != '—') if i == 0 else active_today(['games', 'music'][i-1]))
-        content += flame(xpos[i], active)
+        content += flame(cx-44, active)
     save(lang,content)
