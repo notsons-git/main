@@ -10,9 +10,8 @@
 
 </div>
 
-<p align="center">
-  <img src="./img/quote-patrick-jane.png" alt="When you're dead, you're dead, and until then, there's ice cream. — Patrick Jane" width="100%">
-</p>
+> *“When you're dead, you're dead, and until then, there's ice cream.”*  
+> — **Patrick Jane**
 
 <img src="./img/About.png" alt="About" width="100%">
 
