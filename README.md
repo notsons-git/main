@@ -14,12 +14,6 @@
 
 I build software, explore technologies, and learn through practical projects. This repository brings together my projects, learning materials, and hardware setup.
 
-### Favorites
-
-| Series | Game |
-|:--|:--|
-| **The Mentalist** | **Kingdom Come: Deliverance II** |
-
 <img src="./img/Projects.png" alt="Projects" width="100%">
 
 ### Learning repositories
@@ -40,17 +34,21 @@ I build software, explore technologies, and learn through practical projects. Th
 
 ### Desktop PC
 
-| Component | Hardware | Component | Hardware |
-|:--|:--|:--|:--|
-| **Processor** | AMD Ryzen 5 5600X | **Graphics** | Radeon RX 5700 XT 8 GB |
-| **Memory** | 32 GB DDR4 3200 MHz | **Storage** | 1 TB M.2 NVMe SSD |
+| Component | Hardware |
+|:--|:--|
+| **Processor** | AMD Ryzen 5 5600X |
+| **Graphics** | Radeon RX 5700 XT 8 GB |
+| **Memory** | 32 GB DDR4 3200 MHz |
+| **Storage** | 1 TB M.2 NVMe SSD |
 
 ### Peripherals & displays
 
-| Device | Model | Device | Model |
-|:--|:--|:--|:--|
-| **Keyboard** | AULA HERO 68 HE | **Mouse** | AJAZZ AJ179 Apex |
-| **Main monitor** | Redmi G24 · 165 Hz | **Second monitor** | LG · 60 Hz |
+| Device | Model |
+|:--|:--|
+| **Keyboard** | AULA HERO 68 HE |
+| **Mouse** | AJAZZ AJ179 Apex |
+| **Main monitor** | Redmi G24 · 165 Hz |
+| **Second monitor** | LG · 60 Hz |
 
 ### Laptop
 
