@@ -1,4 +1,4 @@
-name: Generate Pac-Man contribution graph
+name: Generate Breakout contribution graph
 
 on:
   schedule:
@@ -16,12 +16,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate Pac-Man contribution graph SVGs
+      - name: Generate Breakout contribution graph SVGs
         uses: abozanona/pacman-contribution-graph@v5.0.0
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: 'pacman'
-          player_style: 'opportunistic'
+          games: 'breakout'
           hide_month_labels: 'false'
 
       - name: Inline external images into SVG

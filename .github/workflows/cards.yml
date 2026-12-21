@@ -1,0 +1,33 @@
+name: Profile cards
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: profile-cards
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore previously observed days
+        run: |
+          mkdir cards
+          if git ls-remote --exit-code origin refs/heads/widgets; then
+            git fetch --depth=1 origin widgets
+            git archive FETCH_HEAD | tar -x -C cards
+          elif [ "$?" != 2 ]; then exit 1; fi
+      - run: python3 .github/cards.py
+        env:
+          DISCORD_ID: '762730950605275167'
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: widgets
+          build_dir: cards
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

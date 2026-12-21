@@ -1,0 +1,160 @@
+"""Render public profile data. Persist only the latest day and count per streak."""
+import datetime as dt
+import json, os, re, base64, time
+from pathlib import Path
+from urllib.request import Request, urlopen
+from http.client import IncompleteRead
+from xml.etree import ElementTree as ET
+from html import escape
+
+out = Path('cards')
+out.mkdir(exist_ok=True)
+today = dt.datetime.now(dt.timezone.utc).date()
+day = dt.timedelta(days=1)
+file = out / 'days.json'
+state = json.loads(file.read_text()) if file.exists() else {}
+
+def get(url):
+    for attempt in range(2):
+        try:
+            with urlopen(Request(url, headers={'User-Agent':'Mozilla/5.0'}), timeout=18) as res:
+                return res.read().decode()
+        except (IncompleteRead, TimeoutError):
+            if attempt: raise
+
+def observe(key, date):
+    last, count = state.get(key, ['', 0])
+    if date.isoformat() > last:
+        state[key] = [date.isoformat(), count + 1 if last == (date-day).isoformat() else 1]
+
+def streak(key):
+    if key not in state:
+        return '—'
+    last, count = state[key]
+    return count if dt.date.fromisoformat(last) >= today-day else 0
+
+def active_today(key):
+    return key in state and state[key][0] == today.isoformat()
+
+font = base64.b64encode((Path(__file__).parent/'fonts/LibreCaslonDisplay-Regular.ttf').read_bytes()).decode()
+def save(name, content, h=64):
+    svg = f'<svg xmlns="http://www.w3.org/2000/svg" width="840" height="{h}" viewBox="0 0 840 {h}"><style>@font-face{{font-family:Caslon;src:url(data:font/ttf;base64,{font}) format("truetype")}}</style><rect width="840" height="{h}" fill="#160f0b"/><g font-family="Caslon,Georgia,serif" text-anchor="middle">{content}</g></svg>'
+    ET.fromstring(svg)
+    (out / (name+'.svg')).write_text(svg, encoding='utf8')
+
+def flame(x, active):
+    col = '#ff9d32' if active else '#a7a7a7'
+    return f'<text x="{x}" y="50" font-size="25" fill="{col}">🔥</text>'
+
+def label(x,y,value,size,color='#faecd6'):
+    return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>'
+
+def short(s):
+    return s if len(s)<=21 else s[:20]+'…'
+
+dividers = '<path stroke="#957458" d="M280 10v44 M560 10v44"/>'
+uid = os.getenv('DISCORD_ID','')
+game_art = ''
+def artwork(activity):
+    app = str(activity.get('application_id',''))
+    key = str((activity.get('assets') or {}).get('large_image',''))
+    if not app.isdecimal() or not key.isdecimal(): return ''
+    url = f'https://cdn.discordapp.com/app-assets/{app}/{key}.png?size=512'
+    with urlopen(url,timeout=8) as response:
+        data = response.read(1000001)
+    if len(data)>1000000 or not data.startswith(b'\x89PNG'): return ''
+    return 'data:image/png;base64,'+base64.b64encode(data).decode()
+
+def matrix():
+    rain = '<rect width="280" height="64" fill="#03130d"/><g font-family="monospace" font-size="10">'
+    for i in range(25):
+        rain += f'<g transform="translate({8+11*i} 0)"><animateTransform attributeName="transform" type="translate" values="{8+11*i} -12;{8+11*i} 84" dur="{3+(i*7%11)/4}s" begin="-{i*.73}s" repeatCount="indefinite"/>'
+        for j in range(-9,8):
+            v=j%8
+            rain += f'<text y="{j*12}" fill="{("#9fffc9" if v==7 else "#48e98e")}" opacity="{.09+v*.071}">{"01ABCDEF"[(i*3+j*5+i*j)%8]}</text>'
+        rain+='</g>'
+    return rain+'</g>'
+
+def background(x,uri):
+    if not uri: return ''
+    return f'<image x="{x}" width="280" height="64" preserveAspectRatio="xMidYMid slice" href="{uri}" opacity=".46"/>'
+game = ''
+elapsed = None
+if uid.isdecimal():
+    try:
+        presence = json.loads(get('https://api.lanyard.rest/v1/users/'+uid))['data']
+        activity = next((a for a in presence['activities'] if a['type']==0),{})
+        game = activity.get('name','')
+        start = activity.get('timestamps',{}).get('start')
+        if start: elapsed = max(0,int((time.time()-start/1000)/60))
+        if game and activity.get('application_id') and not re.search('studio code|intellij|pycharm|sublime|photoshop|blender|figma',game,re.I):
+            observe('games',today)
+            game_art = artwork(activity)
+    except Exception as error:
+        print('Presence unavailable:',type(error).__name__)
+
+def publish_music():
+    for lang in ['ru','en']:
+        strip = ''
+        if game:
+            duration = '' if elapsed is None else f' · {elapsed//60}:{elapsed%60:02d}'
+            strip = label(420,91,game[:46]+duration+'   /   '+dt.datetime.now(dt.timezone.utc).strftime('%H:%M UTC'),19)
+    save('music-'+lang, (out/'tracks.txt').read_text('utf8')+strip,102 if game else 64)
+try:
+    root = ET.fromstring(get('https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=3&header=0&footer=off&profile=off&logo=0'))
+    rows = []
+    for link in root.findall('.//{*}a'):
+        titles = [e.text for e in link.findall('.//{*}title') if e.text and '\nby ' in e.text]
+        if titles:
+            track, artist = titles[0].split('\nby ',1)
+            rows.append((track,artist.split('\n')[0]))
+    assert len(rows)==3
+    content = ''
+    for image in root.findall('.//{*}image'):
+        href = image.get('href','')
+        i = int(float(image.get('y','0'))//56)
+        if i<3 and re.fullmatch(r'data:image/(?:jpeg|jpg|webp|png);base64,[a-zA-Z0-9+/=]+',href):
+            content += f'<image x="{280*i}" width="280" height="64" preserveAspectRatio="xMidYMid slice" href="{href}" opacity=".46"/>'
+    content += '<rect width="840" height="64" fill="#110a05" opacity=".28"/>'+dividers
+    content += ''.join(label(140+i*280,26,short(t),21,'#fffaf0')+label(140+i*280,50,short(a),17,'#f4dbc3') for i,(t,a) in enumerate(rows))
+    (out/'tracks.txt').write_text(content,'utf8')
+    dates = set()
+    for text in root.itertext():
+        for date in re.findall(r'Scrobbled (\w+ \d+, \d{4}) at',text):
+            dates.add(dt.datetime.strptime(date,'%b %d, %Y').date())
+    for date in sorted(dates):
+        observe('music',date)
+except Exception as error:
+    print('Last.fm unavailable:',type(error).__name__)
+    if not (out/'tracks.txt').exists(): raise
+publish_music()
+
+code = '—'
+try:
+    graph = get('https://github.com/users/notsons-git/contributions')
+    cells = dict(re.findall(r'data-date="([\d-]+)"[^>]*data-level="(\d)"',graph))
+    if (today-day).isoformat() in cells:
+        date = today if int(cells.get(str(today),0)) else today-day
+        code = 0
+        while int(cells.get(str(date),0)):
+            code += 1
+            date -= day
+except Exception as error:
+    print('GitHub unavailable:',type(error).__name__)
+
+file.write_text(json.dumps(state,sort_keys=True))
+cover = re.search(r'<image x="0" [^>]*href="(data:image/[^\"]+)"', (out/'tracks.txt').read_text('utf8'))
+backdrop = matrix()+background(280,game_art)+background(560,cover[1] if cover else '')
+backdrop += '<rect width="840" height="64" fill="#0e0906" opacity=".32"/>'
+for lang,labels in [('ru',['Разработка','Игры','Музыка']),('en',['Development','Gaming','Music'])]:
+    content = backdrop+dividers
+    counts=[code,streak('games') if uid else '—',streak('music')]
+    for i,(title,count) in enumerate(zip(labels,counts)):
+        x = i*280+140
+        content += label(x,25,title,19,'#ffffff')+label(x,52,str(count)+(' дн.' if lang=='ru' else ' d') if count!='—' else count,22,'#ffffff')
+    xpos = [140, 420, 700]
+    content = content
+    for i in range(3):
+        active = (bool(code and code != '—') if i == 0 else active_today(['games', 'music'][i-1]))
+        content += flame(xpos[i], active)
+    save(lang,content)
