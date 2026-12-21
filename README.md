@@ -32,17 +32,11 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 
 <img src="./img/Projects.png" alt="Projects" width="100%">
 
-## COURSE REPOSITORY
+### [Operating Systems & Environments →](https://github.com/notsons-git/test)
 
-# [OPERATING SYSTEMS & ENVIRONMENTS →](https://github.com/notsons-git/test)
+Course notes, laboratory works & practical assignments.
 
-**Course notes · Laboratory works · Practical assignments**
-
-### Other learning repositories
-
-| Repository | Description |
-|:--|:--|
-| [Hardware Architecture](https://github.com/notsons-git/Hardware_architecture) | Class notes, homework, and practical assignments for the Computer Hardware Architecture course. |
+[Hardware Architecture](https://github.com/notsons-git/Hardware_architecture) · Class notes and practical assignments.
 
 ### Personal projects
 
