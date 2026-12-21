@@ -12,7 +12,15 @@
 
 <img src="./img/About.png" alt="About" width="100%">
 
-I build software, explore technologies, and learn through practical projects. This repository brings together my projects, learning materials, and hardware setup.
+<img align="right" src="./img/ascii-red-john.png" width="250" alt="ASCII Red John">
+
+I build software, explore technologies, and learn through practical projects.
+
+This repository brings together my projects, learning materials, and hardware setup.
+
+I enjoy creating useful desktop applications, experimenting with interfaces, and learning by building things instead of only reading about them.
+
+<br clear="right">
 
 <img src="./img/Projects.png" alt="Projects" width="100%">
 
@@ -32,45 +40,54 @@ I build software, explore technologies, and learn through practical projects. Th
 
 <img src="./img/Toolkit.png" alt="Toolkit" width="100%">
 
-<table border="0" width="100%">
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
-        <h3>Desktop PC</h3>
-        <table>
-          <thead>
-            <tr><th>Component</th><th>Hardware</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><strong>Processor</strong></td><td>AMD Ryzen 5 5600X</td></tr>
-            <tr><td><strong>Graphics</strong></td><td>Radeon RX 5700 XT 8 GB</td></tr>
-            <tr><td><strong>Memory</strong></td><td>32 GB DDR4 3200 MHz</td></tr>
-            <tr><td><strong>Storage</strong></td><td>1 TB M.2 NVMe SSD</td></tr>
-          </tbody>
-        </table>
-      </td>
-      <td width="50%" valign="top">
-        <h3>Peripherals &amp; displays</h3>
-        <table>
-          <thead>
-            <tr><th>Device</th><th>Model</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><strong>Keyboard</strong></td><td>AULA HERO 68 HE</td></tr>
-            <tr><td><strong>Mouse</strong></td><td>AJAZZ AJ179 Apex</td></tr>
-            <tr><td><strong>Main monitor</strong></td><td>Redmi G24 · 165 Hz</td></tr>
-            <tr><td><strong>Second monitor</strong></td><td>LG · 60 Hz</td></tr>
-          </tbody>
-        </table>
-      </td>
-    </tr>
-  </tbody>
-</table>
+### Desktop PC
 
-<h3>Laptop</h3>
+<p>
+  <strong>CPU</strong> · AMD Ryzen 5 5600X<br>
+  <strong>GPU</strong> · Radeon RX 5700 XT 8 GB<br>
+  <strong>RAM</strong> · 32 GB DDR4 3200 MHz<br>
+  <strong>Storage</strong> · 1 TB M.2 NVMe SSD
+</p>
+
+### Peripherals &amp; displays
+
+| Device | Model |
+|:--|:--|
+| **Keyboard** | AULA HERO 68 HE |
+| **Mouse** | AJAZZ AJ179 Apex |
+| **Main monitor** | Redmi G24 · 165 Hz |
+| **Second monitor** | LG · 60 Hz |
+
+### Laptop
 
 | Specification | MacBook Air 13″ (2020) |
 |:--|:--|
 | **Processor** | Apple M1 |
 | **Memory** | 8 GB |
 | **Storage** | 256 GB SSD |
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=notsons-git&amp;bg_color=130C06&amp;color=F2EDE8&amp;line=B58B69&amp;point=F3D8BD&amp;area=true&amp;hide_border=true&amp;radius=8" alt="GitHub activity graph" width="100%">
+
+</div>
+
+## Pokémon collection
+
+<div align="center">
+
+<a href="https://gitpokecol.2jun0.com">
+  <img src="https://apigitpokecol.2jun0.com/pokemons/notsons-git?background=plain" alt="notsons-git Pokémon collection" width="100%">
+</a>
+
+</div>
+
+## A little philosophy
+
+<blockquote>
+  <p>«Когда ты мёртв — ты мёртв, а до тех пор есть мороженое»</p>
+  <p><em>"When you're dead, you're dead, and until then, there's ice cream."</em></p>
+  <p>— <strong>Patrick Jane</strong>, <em>The Mentalist</em></p>
+</blockquote>
