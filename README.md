@@ -71,10 +71,10 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 
 
 <p align="center">
-  <sub><em>
-    TYGER! TYGER! BURNING BRIGHT,<br>
-    IN THE FORESTS OF THE NIGHT;<br>
-    WHAT IMMORTAL HAND OR EYE,<br>
-    COULD FRAME THY FEARFUL SYMMETRY?
-  </em></sub>
+  <sub><em><font color="#8B8680">
+    Tyger Tyger, burning bright,<br>
+    In the forests of the night;<br>
+    What immortal hand or eye,<br>
+    Could frame thy fearful symmetry?
+  </font></em></sub>
 </p>
