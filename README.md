@@ -10,8 +10,17 @@
 
 </div>
 
-> *“When you're dead, you're dead, and until then, there's ice cream.”*  
-> — **Patrick Jane**
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <em>“When you're dead, you're dead, and until then, there's ice cream.”</em>
+        <br><br>
+        — <strong>Patrick Jane</strong>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 <img src="./img/About.png" alt="About" width="100%">
 
