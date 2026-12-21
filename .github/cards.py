@@ -45,7 +45,7 @@ def save(name, content, h=64):
 
 def flame(x, active):
     col = '#ff9d32' if active else '#a7a7a7'
-    return f'<text x="{x}" y="44" font-size="19" fill="{col}">🔥</text>'
+    return f'<text x="{x}" y="52" font-size="19" fill="{col}">🔥</text>'
 
 def label(x,y,value,size,color='#faecd6'):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{escape(str(value))}</text>'
@@ -59,12 +59,23 @@ game_art = ''
 def artwork(activity):
     app = str(activity.get('application_id',''))
     key = str((activity.get('assets') or {}).get('large_image',''))
-    if not app.isdecimal() or not key.isdecimal(): return ''
-    url = f'https://cdn.discordapp.com/app-assets/{app}/{key}.png?size=512'
-    with urlopen(url,timeout=8) as response:
-        data = response.read(1000001)
-    if len(data)>1000000 or not data.startswith(b'\x89PNG'): return ''
-    return 'data:image/png;base64,'+base64.b64encode(data).decode()
+    if key.startswith('mp:'):
+        url = 'https://media.discordapp.net/' + key[3:]
+    elif app.isdecimal() and key.isdecimal():
+        url = f'https://cdn.discordapp.com/app-assets/{app}/{key}.png?size=512'
+    else:
+        return ''
+    try:
+        request = Request(url, headers={'User-Agent':'Mozilla/5.0'})
+        with urlopen(request, timeout=8) as response:
+            data = response.read(1000001)
+            mime = response.headers.get_content_type()
+        if len(data)>1000000 or mime not in ('image/png','image/jpeg','image/webp'):
+            return ''
+        return f'data:{mime};base64,'+base64.b64encode(data).decode()
+    except Exception as error:
+        print('Game artwork unavailable:',type(error).__name__)
+        return ''
 
 def matrix():
     rain = '<rect width="280" height="64" fill="#03130d"/><g font-family="monospace" font-size="10">'
@@ -79,29 +90,86 @@ def matrix():
 def background(x,uri):
     if not uri: return ''
     return f'<image x="{x}" width="280" height="64" preserveAspectRatio="xMidYMid slice" href="{uri}" opacity=".46"/>'
-game = ''
-elapsed = None
+current_game_active = False
+last_game = state.get('last_game')
 if uid.isdecimal():
     try:
         presence = json.loads(get('https://api.lanyard.rest/v1/users/'+uid))['data']
-        activity = next((a for a in presence['activities'] if a['type']==0),{})
-        game = activity.get('name','')
-        start = activity.get('timestamps',{}).get('start')
-        if start: elapsed = max(0,int((time.time()-start/1000)/60))
-        if game and activity.get('application_id') and not re.search('studio code|intellij|pycharm|sublime|photoshop|blender|figma',game,re.I):
+        ignored_apps = re.compile(
+            r'\b(open\s?code|visual studio code|vs code|vscode|cursor|intellij(?: idea)?|'
+            r'pycharm|webstorm|rider|clion|sublime text|photoshop|illustrator|blender|'
+            r'figma|android studio|xcode|eclipse|visual studio|windows terminal|terminal|'
+            r'powershell|command prompt|notepad\+\+|obs(?: studio)?|chrome|firefox|'
+            r'microsoft edge)\b',
+            re.I
+        )
+        activity = next((
+            a for a in presence.get('activities', [])
+            if a.get('type') == 0
+            and a.get('name')
+            and not ignored_apps.search(str(a.get('name','')))
+        ), None)
+        if activity:
+            start = (activity.get('timestamps') or {}).get('start')
+            last_game = {
+                'name': str(activity.get('name','')),
+                'details': str(activity.get('details') or ''),
+                'state': str(activity.get('state') or ''),
+                'application_id': str(activity.get('application_id') or ''),
+                'large_image': str((activity.get('assets') or {}).get('large_image') or ''),
+                'started_at': start if isinstance(start,(int,float)) else None,
+                'seen_at': dt.datetime.now(dt.timezone.utc).isoformat(timespec='minutes')
+            }
+            state['last_game'] = last_game
             observe('games',today)
-            game_art = artwork(activity)
+            current_game_active = True
     except Exception as error:
         print('Presence unavailable:',type(error).__name__)
 
 def publish_music():
     src = (out/'tracks.txt').read_text('utf8') if (out/'tracks.txt').exists() else ''
     for lang in ['ru','en']:
-        strip = ''
-        if game:
-            duration = '' if elapsed is None else f' · {elapsed//60}:{elapsed%60:02d}'
-            strip = label(420,91,game[:46]+duration+'   /   '+dt.datetime.now(dt.timezone.utc).strftime('%H:%M UTC'),19)
-        save('music-'+lang, src+strip,102 if game else 64)
+        save('music-'+lang, src, 64)
+
+def publish_gaming():
+    game = last_game or {}
+    art = artwork(game) if game else ''
+    name = game.get('name','')
+    details = ' · '.join(part for part in (game.get('details',''),game.get('state','')) if part)
+    if current_game_active:
+        heading = 'СЕЙЧАС ИГРАЕТ' if lang == 'ru' else 'NOW PLAYING'
+        start = game.get('started_at')
+        if start:
+            minutes = max(0,int((time.time()-start/1000)/60))
+            details = (details+' · ' if details else '') + f'{minutes//60}:{minutes%60:02d}'
+    elif game:
+        heading = 'ПОСЛЕДНЯЯ ИГРА' if lang == 'ru' else 'LAST PLAYED'
+        seen = game.get('seen_at')
+        if seen:
+            try:
+                stamp = dt.datetime.fromisoformat(seen).astimezone(dt.timezone.utc)
+                when = stamp.strftime('%d %b %Y · %H:%M UTC')
+                details = (details+' · ' if details else '') + when
+            except ValueError:
+                pass
+    else:
+        heading = 'ПОСЛЕДНЯЯ ИГРА' if lang == 'ru' else 'LAST PLAYED'
+        name = 'Пока нет данных об игре' if lang == 'ru' else 'No game activity recorded yet'
+        details = 'Запусти игру с включённой активностью Discord' if lang == 'ru' else 'Start a game with Discord activity sharing enabled'
+    if len(details)>92:
+        details = details[:89]+'…'
+    for lang in ['ru','en']:
+        heading = ('СЕЙЧАС ИГРАЕТ' if current_game_active else 'ПОСЛЕДНЯЯ ИГРА') if lang == 'ru' else ('NOW PLAYING' if current_game_active else 'LAST PLAYED')
+        display_name = name or ('Пока нет данных об игре' if lang == 'ru' else 'No game activity recorded yet')
+        display_details = details or ('Нет дополнительной информации' if lang == 'ru' else 'No additional activity details')
+        content = ''
+        if art:
+            content += f'<image x="0" y="0" width="840" height="96" preserveAspectRatio="xMidYMid slice" href="{art}" opacity=".42"/>'
+        content += '<rect width="840" height="96" fill="#160f0b" opacity=".64"/>'
+        content += label(420,25,heading,15,'#d7bda4')
+        content += label(420,59,display_name[:56],27,'#fffaf0')
+        content += label(420,83,display_details,14,'#f4dbc3')
+        save('gaming-'+lang,content,96)
 try:
     root = ET.fromstring(get('https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=3&header=0&footer=off&profile=off&logo=0'))
     rows = []
@@ -149,12 +217,17 @@ file.write_text(json.dumps(state,sort_keys=True))
 cover = re.search(r'<image x="0" [^>]*href="(data:image/[^\"]+)"', (out/'tracks.txt').read_text('utf8'))
 backdrop = matrix()+background(280,game_art)+background(560,cover[1] if cover else '')
 backdrop += '<rect width="840" height="64" fill="#0e0906" opacity=".32"/>'
+publish_gaming()
+
 for lang,labels in [('ru',['Разработка','Игры','Музыка']),('en',['Development','Gaming','Music'])]:
     content = backdrop+dividers
     counts=[code,streak('games') if uid else '—',streak('music')]
     for i,(title,count) in enumerate(zip(labels,counts)):
         cx = i*280+140
-        content += label(cx,25,title,19,'#ffffff')+label(cx,52,str(count)+(' дн.' if lang=='ru' else ' d') if count!='—' else count,22,'#ffffff')
+        count_text = str(count)+(' дн.' if lang=='ru' else ' d') if count!='—' else count
+        content += label(cx,25,title,19,'#ffffff')+label(cx,52,count_text,22,'#ffffff')
         active = (bool(code and code != '—') if i == 0 else active_today(['games', 'music'][i-1]))
-        content += flame(cx-44, active)
+        flame_x = cx - (len(count_text)*12.1/2) - 13
+        content += flame(flame_x, active)
     save(lang,content)
+
