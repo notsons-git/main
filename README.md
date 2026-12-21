@@ -32,18 +32,15 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 
 <img src="./img/Projects.png" alt="Projects" width="100%">
 
-### [Operating Systems & Environments →](https://github.com/notsons-git/test)
+### Coursework
 
-Course notes, laboratory works & practical assignments.
-
-[Hardware Architecture](https://github.com/notsons-git/Hardware_architecture) · Class notes and practical assignments.
+- **[Operating Systems and Environments](https://github.com/notsons-git/test)** — Notes and laboratory assignments.
+- **[Computer Hardware Architecture](https://github.com/notsons-git/Hardware_architecture)** — Class notes and practical assignments.
 
 ### Personal projects
 
-| Project | Description |
-|:--|:--|
-| [NotAconverter](https://github.com/notsons-git/notaconverter) | A desktop app for converting videos, GIFs, and images into Telegram-ready WebM/VP9 video stickers. |
-| [PlayPick](https://github.com/notsons-git/PlayPick) | A Windows app that organizes a local game library and helps choose what to play using filters and roulette modes. |
+- **[NotAconverter](https://github.com/notsons-git/notaconverter)** — Converts videos, GIFs, and images into Telegram-ready WebM/VP9 stickers.
+- **[PlayPick](https://github.com/notsons-git/PlayPick)** — Organizes a local game library and helps choose what to play.
 
 <img src="./img/Toolkit.png" alt="Toolkit" width="100%">
 
