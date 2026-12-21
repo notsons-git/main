@@ -1,4 +1,4 @@
-<div align="right"><sub><a href="./README.md">EN</a> / <strong>RU</strong></sub></div>
+<div align="center"><sub><a href="./README.md">EN</a> / <strong>RU</strong></sub></div>
 
 <div align="center">
 
