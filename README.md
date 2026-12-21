@@ -18,7 +18,7 @@
 
 <div align="center">
 
-<img src="https://lastfm-api.batuhantrkgl.tech/api/widget/notsons?theme=dark" alt="Last.fm Now Playing">
+![Now playing on Last.fm](https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&count=1&theme=dark&bg_color=130C06&border_radius=0&header_style=none&footer_style=none&maxage=120)
 
 </div>
 
