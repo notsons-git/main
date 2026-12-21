@@ -20,17 +20,15 @@
 <img src="./img/About.png" width="100%" alt="Обо мне">
 
 
-<table width="100%" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="72%" align="left" valign="top">
-      <em>Я всё ещё ищу своё место в мире.</em><br>
-      Учусь в колледже, принимаю жизнь такой, какая она есть, и плыву по течению — пока волна держит меня на плаву.
-    </td>
-    <td width="28%" align="right" valign="top">
-      <img src="./img/john.gif" width="100%" alt="Red John · ASCII">
-    </td>
-  </tr>
-</table>
+<img src="./img/john.gif" align="right" width="26%" alt="Red John · ASCII">
+
+<p align="left"><em>Я всё ещё ищу своё место в мире.</em><br>
+Учусь в колледже,<br>
+принимаю жизнь такой, какая она есть,<br>
+и плыву по течению — пока волна<br>
+держит меня на плаву.</p>
+
+<br clear="all">
 
 <img src="./img/Projects.png" width="100%" alt="Проекты">
 
@@ -120,17 +118,15 @@
 <img src="./img/About.png" width="100%" alt="About">
 
 
-<table width="100%" cellpadding="0" cellspacing="0">
-  <tr>
-    <td width="72%" align="left" valign="top">
-      <em>I'm still finding my place in the world.</em><br>
-      For now, I'm studying at college, taking life as it comes, and going with the flow — while the wave keeps me afloat.
-    </td>
-    <td width="28%" align="right" valign="top">
-      <img src="./img/john.gif" width="100%" alt="Red John · ASCII">
-    </td>
-  </tr>
-</table>
+<img src="./img/john.gif" align="right" width="26%" alt="Red John · ASCII">
+
+<p align="left"><em>I'm still finding my place in the world.</em><br>
+For now, I'm studying at college,<br>
+taking life as it comes,<br>
+and going with the flow —<br>
+while the wave keeps me afloat.</p>
+
+<br clear="all">
 
 <img src="./img/Projects.png" width="100%" alt="Projects">
 
