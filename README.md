@@ -1,3 +1,5 @@
+<div align="right"><sub><strong>EN</strong> / <a href="./README.ru.md">RU</a></sub></div>
+
 <div align="center">
 
 <img src="./img/header.png" alt="notsons" width="100%">
