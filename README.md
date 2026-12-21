@@ -8,7 +8,7 @@
   <tbody>
     <tr>
       <td align="center">
-        <em>“When you're dead, you're dead, and until then, there's ice cream.”</em>
+        <em>When you're dead, you're dead, and until then, there's ice cream.</em>
         <br>
         © <strong>Patrick Jane</strong>
       </td>
@@ -70,11 +70,11 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 </div>
 
 
-<p align="center">
-  <sub><em><font color="#8B8680">
-    Tyger Tyger, burning bright,<br>
-    In the forests of the night;<br>
-    What immortal hand or eye,<br>
-    Could frame thy fearful symmetry?
-  </font></em></sub>
-</p>
+<div align="center">
+
+> <sub><em>Tyger Tyger, burning bright,</em></sub>  
+> <sub><em>In the forests of the night;</em></sub>  
+> <sub><em>What immortal hand or eye,</em></sub>  
+> <sub><em>Could frame thy fearful symmetry?</em></sub>
+
+</div>
