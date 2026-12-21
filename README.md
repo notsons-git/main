@@ -10,15 +10,12 @@
 
 </div>
 
-<table align="center" width="100%">
+<table align="center">
   <tbody>
     <tr>
       <td align="center">
-        <br>
-        <h3>«Когда ты мёртв — ты мёртв, а до тех пор есть мороженое»</h3>
-        <p><em>"When you're dead, you're dead, and until then, there's ice cream."</em></p>
-        <p>— <strong>Patrick Jane</strong> · <em>The Mentalist</em></p>
-        <br>
+        <p><em>“WHEN YOU'RE DEAD, YOU'RE DEAD, AND UNTIL THEN, THERE'S ICE CREAM.”</em></p>
+        <p>— <strong>Patrick Jane</strong></p>
       </td>
     </tr>
   </tbody>
@@ -50,36 +47,20 @@ I’m still finding my place in the world. For now, I’m studying at college, t
 
 <img src="./img/Toolkit.png" alt="Toolkit" width="100%">
 
-<table border="0" width="100%">
-  <tbody>
-    <tr>
-      <td width="50%" valign="top">
-        <h3><img src="./img/icons/PC-icon.png" width="32" height="32" align="absmiddle" alt=""> Desktop PC</h3>
-        <p>
-          <strong>CPU</strong> · AMD Ryzen 5 5600X<br>
-          <strong>GPU</strong> · Radeon RX 5700 XT 8 GB<br>
-          <strong>RAM</strong> · 32 GB DDR4 3200 MHz<br>
-          <strong>Storage</strong> · 1 TB M.2 NVMe SSD<br>
-          <strong>Laptop</strong> · MacBook Air 13″ (2020), Apple M1, 8 GB RAM, 256 GB SSD
-        </p>
-      </td>
-      <td width="50%" valign="top">
-        <h3><img src="./img/icons/Joystick-icon.png" width="32" height="32" align="absmiddle" alt=""> Peripherals &amp; displays</h3>
-        <table>
-          <thead>
-            <tr><th>Device</th><th>Model</th></tr>
-          </thead>
-          <tbody>
-            <tr><td><strong>Keyboard</strong></td><td>AULA HERO 68 HE</td></tr>
-            <tr><td><strong>Mouse</strong></td><td>AJAZZ AJ179 Apex</td></tr>
-            <tr><td><strong>Main monitor</strong></td><td>Redmi G24 · 165 Hz</td></tr>
-            <tr><td><strong>Second monitor</strong></td><td>LG · 60 Hz</td></tr>
-          </tbody>
-        </table>
-      </td>
-    </tr>
-  </tbody>
-</table>
+### <img src="./img/icons/PC-icon.png" width="32" height="32" align="absmiddle" alt=""> Desktop PC
+
+**CPU** · AMD Ryzen 5 5600X  
+**GPU** · Radeon RX 5700 XT 8 GB  
+**RAM** · 32 GB DDR4 3200 MHz  
+**Storage** · 1 TB M.2 NVMe SSD  
+**Laptop** · MacBook Air 13″ (2020) · Apple M1 · 8 GB RAM · 256 GB SSD
+
+### <img src="./img/icons/Joystick-icon.png" width="32" height="32" align="absmiddle" alt=""> Peripherals &amp; displays
+
+**Keyboard** · AULA HERO 68 HE  
+**Mouse** · AJAZZ AJ179 Apex  
+**Main monitor** · Redmi G24 · 165 Hz  
+**Second monitor** · LG · 60 Hz
 
 ## GitHub contribution activity
 
