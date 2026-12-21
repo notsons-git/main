@@ -154,7 +154,7 @@ def publish_gaming():
             except ValueError:
                 pass
     else:
-        details = 'Запусти игру с включённой активностью Discord'
+        details = ''
 
     if len(details)>92:
         details = details[:89]+'…'
@@ -166,7 +166,10 @@ def publish_gaming():
             heading = 'ПОСЛЕДНЯЯ ИГРА' if lang == 'ru' else 'LAST PLAYED'
 
         display_name = name or ('Пока нет данных об игре' if lang == 'ru' else 'No game activity recorded yet')
-        display_details = details or ('Нет дополнительной информации' if lang == 'ru' else 'No additional activity details')
+        display_details = details or (
+            'Запусти игру с включённой активностью Discord' if lang == 'ru'
+            else 'Start a game with Discord activity sharing enabled'
+        )
 
         content = ''
         if art:
@@ -222,6 +225,7 @@ except Exception as error:
 
 file.write_text(json.dumps(state,sort_keys=True))
 cover = re.search(r'<image x="0" [^>]*href="(data:image/[^\"]+)"', (out/'tracks.txt').read_text('utf8'))
+game_art = artwork(last_game) if last_game else ''
 backdrop = matrix()+background(280,game_art)+background(560,cover[1] if cover else '')
 backdrop += '<rect width="840" height="64" fill="#0e0906" opacity=".32"/>'
 publish_gaming()
