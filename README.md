@@ -32,41 +32,45 @@ I build software, explore technologies, and learn through practical projects. Th
 
 <img src="./img/Toolkit.png" alt="Toolkit" width="100%">
 
-<table align="left">
-  <caption><strong>Desktop PC</strong></caption>
-  <thead>
-    <tr><th>Component</th><th>Hardware</th></tr>
-  </thead>
+<table border="0" width="100%">
   <tbody>
-    <tr><td><strong>Processor</strong></td><td>AMD Ryzen 5 5600X</td></tr>
-    <tr><td><strong>Graphics</strong></td><td>Radeon RX 5700 XT 8 GB</td></tr>
-    <tr><td><strong>Memory</strong></td><td>32 GB DDR4 3200 MHz</td></tr>
-    <tr><td><strong>Storage</strong></td><td>1 TB M.2 NVMe SSD</td></tr>
+    <tr>
+      <td width="50%" valign="top">
+        <h3>Desktop PC</h3>
+        <table>
+          <thead>
+            <tr><th>Component</th><th>Hardware</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Processor</strong></td><td>AMD Ryzen 5 5600X</td></tr>
+            <tr><td><strong>Graphics</strong></td><td>Radeon RX 5700 XT 8 GB</td></tr>
+            <tr><td><strong>Memory</strong></td><td>32 GB DDR4 3200 MHz</td></tr>
+            <tr><td><strong>Storage</strong></td><td>1 TB M.2 NVMe SSD</td></tr>
+          </tbody>
+        </table>
+      </td>
+      <td width="50%" valign="top">
+        <h3>Peripherals &amp; displays</h3>
+        <table>
+          <thead>
+            <tr><th>Device</th><th>Model</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Keyboard</strong></td><td>AULA HERO 68 HE</td></tr>
+            <tr><td><strong>Mouse</strong></td><td>AJAZZ AJ179 Apex</td></tr>
+            <tr><td><strong>Main monitor</strong></td><td>Redmi G24 · 165 Hz</td></tr>
+            <tr><td><strong>Second monitor</strong></td><td>LG · 60 Hz</td></tr>
+          </tbody>
+        </table>
+      </td>
+    </tr>
   </tbody>
 </table>
-<table align="left">
-  <caption><strong>Peripherals &amp; displays</strong></caption>
-  <thead>
-    <tr><th>Device</th><th>Model</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>Keyboard</strong></td><td>AULA HERO 68 HE</td></tr>
-    <tr><td><strong>Mouse</strong></td><td>AJAZZ AJ179 Apex</td></tr>
-    <tr><td><strong>Main monitor</strong></td><td>Redmi G24 · 165 Hz</td></tr>
-    <tr><td><strong>Second monitor</strong></td><td>LG · 60 Hz</td></tr>
-  </tbody>
-</table>
-<br clear="all">
 
-<table align="left">
-  <caption><strong>Laptop</strong></caption>
-  <thead>
-    <tr><th>Specification</th><th>MacBook Air 13″ (2020)</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>Processor</strong></td><td>Apple M1</td></tr>
-    <tr><td><strong>Memory</strong></td><td>8 GB</td></tr>
-    <tr><td><strong>Storage</strong></td><td>256 GB SSD</td></tr>
-  </tbody>
-</table>
-<br clear="all">
+<h3>Laptop</h3>
+
+| Specification | MacBook Air 13″ (2020) |
+|:--|:--|
+| **Processor** | Apple M1 |
+| **Memory** | 8 GB |
+| **Storage** | 256 GB SSD |
