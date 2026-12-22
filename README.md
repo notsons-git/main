@@ -8,7 +8,7 @@
   <a href="https://cybershoke.net/ru/profile/76561199078729625/config"><img src="./img/cs2.png" height="32" align="absmiddle" alt=""></a>
 </p>
 
-<details name="notsons-language">
+<details name="notsons-language" open>
 <summary><strong>RU · Русский</strong></summary>
 
 <table align="center" cellpadding="14">
@@ -17,7 +17,7 @@
       <td align="center">
         <em>“Когда ты мёртв, ты мёртв. А пока — есть мороженое.”</em>
         <br>
-        © <strong>Patrick Jane</strong>
+        — <strong>Patrick Jane</strong>
       </td>
     </tr>
   </tbody>
@@ -49,11 +49,15 @@
 
 <h2 align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <em>Собственные проекты</em></h2>
 
+<a href="https://raw.githubusercontent.com/notsons-git/notaconverter/main/docs/images/screenshot_home.png"><img src="https://raw.githubusercontent.com/notsons-git/notaconverter/main/docs/images/screenshot_home.png" align="right" height="92" hspace="10" alt="NotAconverter interface preview"></a>
 <h3 align="left"><a href="https://github.com/notsons-git/notaconverter">NotAconverter</a> · <em>стикеры для Telegram из видео, GIF и изображений.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/notaconverter/releases/tag/v1.2.0"><img src="./img/buttons/notaconverter.svg" alt="v1.2.0"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-Setup-1.2.0.exe"><img src="./img/buttons/notaconverter-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-macOS-arm64.dmg"><img src="./img/buttons/notaconverter-mac.svg" alt="Download macOS Apple Silicon DMG"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-x86_64.AppImage"><img src="./img/buttons/notaconverter-linux.svg" alt="Download Linux x86_64 AppImage"></a><a href="https://github.com/notsons-git/notaconverter"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
+<br clear="all">
 
+<a href="https://raw.githubusercontent.com/notsons-git/PlayPick/main/docs/images/screenshot_home.png"><img src="https://raw.githubusercontent.com/notsons-git/PlayPick/main/docs/images/screenshot_home.png" align="right" height="92" hspace="10" alt="PlayPick interface preview"></a>
 <h3 align="left"><a href="https://github.com/notsons-git/PlayPick">PlayPick</a> · <em>случайный выбор и запуск игры из библиотеки.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/PlayPick/releases/tag/v0.1.1-beta"><img src="./img/buttons/PlayPick.svg" alt="v0.1.1-beta"></a><a href="https://github.com/notsons-git/PlayPick/releases/download/v0.1.1-beta/PlayPick-Setup-0.1.1.exe"><img src="./img/buttons/PlayPick-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/PlayPick"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
+<br clear="all">
 
 <img src="./img/Toolkit.png" width="100%" alt="Оборудование">
 
@@ -107,7 +111,7 @@
 
 </details>
 
-<details name="notsons-language" open>
+<details name="notsons-language">
 <summary><strong>EN · English</strong></summary>
 
 <table align="center" cellpadding="14">
@@ -116,7 +120,7 @@
       <td align="center">
         <em>“When you're dead, you're dead, and until then, there's ice cream.”</em>
         <br>
-        © <strong>Patrick Jane</strong>
+        — <strong>Patrick Jane</strong>
       </td>
     </tr>
   </tbody>
@@ -148,11 +152,15 @@ while the wave keeps me afloat.</p>
 
 <h2 align="left"><img src="./img/project-icon.png" width="34" height="34" align="absmiddle" alt=""> <em>Personal projects</em></h2>
 
+<a href="https://raw.githubusercontent.com/notsons-git/notaconverter/main/docs/images/screenshot_home.png"><img src="https://raw.githubusercontent.com/notsons-git/notaconverter/main/docs/images/screenshot_home.png" align="right" height="92" hspace="10" alt="NotAconverter interface preview"></a>
 <h3 align="left"><a href="https://github.com/notsons-git/notaconverter">NotAconverter</a> · <em>turn videos, GIFs and images into Telegram stickers.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/notaconverter/releases/tag/v1.2.0"><img src="./img/buttons/notaconverter.svg" alt="v1.2.0"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-Setup-1.2.0.exe"><img src="./img/buttons/notaconverter-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-macOS-arm64.dmg"><img src="./img/buttons/notaconverter-mac.svg" alt="Download macOS Apple Silicon DMG"></a><a href="https://github.com/notsons-git/notaconverter/releases/download/v1.2.0/NotAconverter-1.2.0-x86_64.AppImage"><img src="./img/buttons/notaconverter-linux.svg" alt="Download Linux x86_64 AppImage"></a><a href="https://github.com/notsons-git/notaconverter"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
+<br clear="all">
 
+<a href="https://raw.githubusercontent.com/notsons-git/PlayPick/main/docs/images/screenshot_home.png"><img src="https://raw.githubusercontent.com/notsons-git/PlayPick/main/docs/images/screenshot_home.png" align="right" height="92" hspace="10" alt="PlayPick interface preview"></a>
 <h3 align="left"><a href="https://github.com/notsons-git/PlayPick">PlayPick</a> · <em>pick and launch a random game from your library.</em></h3>
 <p align="left"><a href="https://github.com/notsons-git/PlayPick/releases/tag/v0.1.1-beta"><img src="./img/buttons/PlayPick.svg" alt="v0.1.1-beta"></a><a href="https://github.com/notsons-git/PlayPick/releases/download/v0.1.1-beta/PlayPick-Setup-0.1.1.exe"><img src="./img/buttons/PlayPick-win.svg" alt="Download Windows installer"></a><a href="https://github.com/notsons-git/PlayPick"><img src="./img/buttons/repo.svg" alt="Repository →"></a></p>
+<br clear="all">
 
 <img src="./img/Toolkit.png" width="100%" alt="Toolkit">
 
