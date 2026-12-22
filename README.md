@@ -81,7 +81,7 @@
 <img src="./img/Activity.png" width="100%" alt="04 · Activity">
 
 <h3 align="left">Последние прослушивания · Last.fm</h3>
-<img src="https://notsons-git.github.io/notsons-git/music-ru.svg?v=cbc3eede468b" width="100%" alt="Last.fm · недавно прослушанные треки">
+<img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&amp;count=3&amp;width=840&amp;theme=dark&amp;bg_color=160f0b&amp;text_color=fffaf0&amp;artist_color=f4dbc3&amp;meta_color=d7bda4&amp;accent_color=957458&amp;art=1&amp;header=0&amp;footer=off&amp;profile=off&amp;logo=0&amp;radius=0&amp;time=1&amp;loved=off" width="100%" alt="Last.fm · недавно прослушанные треки">
 <h3 align="left">Последняя игровая активность · Discord</h3>
 <img src="https://notsons-git.github.io/notsons-git/gaming-ru.svg" width="100%" alt="Последняя игра из Discord">
 <h3 align="left">Серии активности</h3>
@@ -180,7 +180,7 @@ while the wave keeps me afloat.</p>
 <img src="./img/Activity.png" width="100%" alt="04 · Activity">
 
 <h3 align="left">Recently played · Last.fm</h3>
-<img src="https://notsons-git.github.io/notsons-git/music-en.svg?v=cbc3eede468b" width="100%" alt="Last.fm · recently played tracks">
+<img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=notsons&amp;count=3&amp;width=840&amp;theme=dark&amp;bg_color=160f0b&amp;text_color=fffaf0&amp;artist_color=f4dbc3&amp;meta_color=d7bda4&amp;accent_color=957458&amp;art=1&amp;header=0&amp;footer=off&amp;profile=off&amp;logo=0&amp;radius=0&amp;time=1&amp;loved=off" width="100%" alt="Last.fm · recently played tracks">
 <h3 align="left">Latest gaming activity · Discord</h3>
 <img src="https://notsons-git.github.io/notsons-git/gaming-en.svg" width="100%" alt="Last game from Discord">
 <h3 align="left">Activity streaks</h3>
