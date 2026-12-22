@@ -2,11 +2,6 @@
 <html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head><body>
 <img src="./img/header.png" width="100%" alt="notsons · About · Projects · Toolkit">
 
-<p align="center">
-  <a href="https://steamcommunity.com/id/notsons"><img src="./img/steam.png" height="32" align="absmiddle" alt=""></a>&nbsp;&nbsp;
-  <a href="https://youtube.com/@notsons"><img src="./img/yt.png" height="32" align="absmiddle" alt=""></a>&nbsp;&nbsp;
-  <a href="https://cybershoke.net/ru/profile/76561199078729625/config"><img src="./img/cs2.png" height="32" align="absmiddle" alt=""></a>
-</p>
 
 <details name="notsons-language" open>
 <summary><strong>RU · Русский</strong></summary>
