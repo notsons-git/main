@@ -27,15 +27,6 @@ jobs:
       - run: python3 .github/cards.py
         env:
           DISCORD_ID: '762730950605275167'
-      - name: Commit README cache-key change
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          if ! git diff --cached --quiet; then
-            git commit -m "Refresh music card cache key"
-            git push
-          fi
       - uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: widgets
