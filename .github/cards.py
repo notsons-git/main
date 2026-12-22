@@ -233,7 +233,7 @@ readme_path = Path('README.md')
 if readme_path.exists():
     readme = readme_path.read_text('utf8')
     updated = re.sub(
-        r'(https://notsons-git\\.github\\.io/notsons-git/music-(?:ru|en)\\.svg)(?:\\?v=[^"\\s]*)?',
+        r'(https://notsons-git\.github\.io/notsons-git/music-(?:ru|en)\.svg)(?:\?v=[^"\s]*)?',
         lambda match: f'{match.group(1)}?v={music_version}',
         readme
     )
