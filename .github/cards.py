@@ -1,6 +1,6 @@
 """Render public profile data. Persist only the latest day and count per streak."""
 import datetime as dt
-import json, os, re, base64, time
+import json, os, re, base64, time, hashlib
 from pathlib import Path
 from urllib.request import Request, urlopen
 from http.client import IncompleteRead
@@ -225,6 +225,21 @@ except Exception as error:
     if not (out/'tracks.txt').exists():
         (out/'tracks.txt').write_text(dividers,'utf8')
 publish_music()
+
+# Change the README image URL only when the rendered music card changes.
+# This gives GitHub Camo a fresh cache key without creating commits every 5 minutes.
+music_version = hashlib.sha256((out/'tracks.txt').read_bytes()).hexdigest()[:12]
+readme_path = Path('README.md')
+if readme_path.exists():
+    readme = readme_path.read_text('utf8')
+    updated = re.sub(
+        r'(https://notsons-git\\.github\\.io/notsons-git/music-(?:ru|en)\\.svg)(?:\\?v=[^"\\s]*)?',
+        lambda match: f'{match.group(1)}?v={music_version}',
+        readme
+    )
+    if updated != readme:
+        readme_path.write_text(updated, encoding='utf8')
+        print(f'Music card cache key updated: {music_version}')
 
 code = '—'
 try:
