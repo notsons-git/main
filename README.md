@@ -3,7 +3,7 @@
 <img src="./img/header.png" width="100%" alt="notsons · About · Projects · Toolkit">
 
 
-<details name="notsons-language" open>
+<details name="notsons-language">
 <summary><strong>EN · English</strong></summary>
 
 <table align="center" cellpadding="14">
@@ -106,7 +106,7 @@ while the wave keeps me afloat.</p>
 
 </details>
 
-<details name="notsons-language">
+<details name="notsons-language" open>
 <summary><strong>RU · Русский</strong></summary>
 
 <table align="center" cellpadding="14">
